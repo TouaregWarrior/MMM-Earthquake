@@ -144,13 +144,9 @@ All my MagicMirror modules are developed and maintained in my spare time.
 
 [![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/touaregwarrior)
 
-## License
 
 [MIT](LICENSE.md) · 
 
-## CHANGELOG
-
 [Changelog](CHANGELOG.md) · 
 
-## CODE_OF_CONDUCT
 [Code of Conduct](CODE_OF_CONDUCT.md)
