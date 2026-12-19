@@ -1,12 +1,10 @@
 # MMM-Earthquake
 
-A worldwide earthquake list for [MagicMirror²](https://magicmirror.builders/) by TouaregWarrior.
+A worldwide earthquake list for [MagicMirror²](https://magicmirror.builders/) by TouaregWarrior. Displays the latest earthquakes worldwide using USGS data, with colour-coded magnitudes, locations, depths and event times. Features configurable magnitude thresholds, geographic filtering, significant earthquake alerts, new event highlighting and rolling 24-hour statistics. No API key required.
 
 ## Example
 
 ![MMM-Earthquake](MMM-Earthquake.png)
-
-Displays the latest earthquakes worldwide using USGS data, with colour-coded magnitudes, locations, depths and event times. Features configurable magnitude thresholds, geographic filtering, significant earthquake alerts, new event highlighting and rolling 24-hour statistics. No API key required.
 
 ## Features
 
