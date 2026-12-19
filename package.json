@@ -1,0 +1,22 @@
+{
+  "name": "mmm-earthquake",
+  "version": "1.0.0",
+  "description": "Displays the latest earthquakes worldwide using USGS data, with colour-coded magnitudes, locations, depths and event times. Features configurable magnitude thresholds, geographic filtering, significant earthquake alerts, new event highlighting and rolling 24-hour statistics. No API key required.",
+  "author": "TouaregWarrior",
+  "license": "MIT",
+  "keywords": [
+    "earthquake",
+    "usgs",
+    "seismic"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TouaregWarrior/MMM-Earthquake.git"
+  }
+}

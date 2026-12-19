@@ -1,0 +1,17 @@
+.MMM-Earthquake .module-header { text-align:left; }
+.MMM-Earthquake .eq-list { font-size:18px; font-weight:300; color:#ddd; line-height:24px; font-variant-numeric:tabular-nums; }
+.MMM-Earthquake .eq-row { display:grid; grid-template-columns:30px minmax(0,1fr) var(--eq-time,46px); gap:6px; text-align:right; align-items:center; padding:3px 0; }
+.MMM-Earthquake .eq-depth { grid-template-columns:30px minmax(0,1fr) 64px var(--eq-time,46px); }
+.MMM-Earthquake .eq-row > :first-child, .MMM-Earthquake .eq-place { text-align:left; }
+.MMM-Earthquake .eq-place { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.MMM-Earthquake .eq-label { font-size:13px; line-height:18px; white-space:nowrap; color:#aaa; border-bottom:1px solid #333; }
+.MMM-Earthquake .eq-mag { font-weight:400; }
+.MMM-Earthquake .eq-time { color:#bbb; }
+.MMM-Earthquake .eq-note { color:#ffc468; font-size:15px; text-align:left; }
+.MMM-Earthquake .eq-history { --eq-time:120px; }
+.MMM-Earthquake .eq-new { background:rgba(155,200,235,.13); }
+.MMM-Earthquake .eq-stats, .MMM-Earthquake .eq-info { color:#aaa; font-size:14px; line-height:20px; text-align:left; }
+.MMM-Earthquake .eq-stats { border-top:1px solid #444; padding-top:5px; margin-top:4px; }
+.MMM-Earthquake .eq-alert { display:grid; grid-template-columns:auto minmax(0,1fr) auto; gap:10px; border-left:3px solid #ff693f; background:#281611; padding:5px 8px; margin-bottom:5px; }
+.MMM-Earthquake .eq-wave { color:#81ceff; text-decoration:none; }
+.MMM-Earthquake .eq-time { white-space:nowrap; }
