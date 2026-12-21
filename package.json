@@ -1,7 +1,8 @@
 {
   "name": "mmm-earthquake",
   "version": "1.0.0",
-  "description": "Displays the latest earthquakes worldwide using USGS data, with colour-coded magnitudes, locations, depths and event times. Features configurable magnitude thresholds, geographic filtering, significant earthquake alerts, new event highlighting and rolling 24-hour statistics. No API key required.",
+  "type": "commonjs",
+  "description": "Display recent USGS earthquakes on MagicMirror² with magnitude colours, regional filters and 24-hour statistics.",
   "author": "TouaregWarrior",
   "license": "MIT",
   "keywords": [
