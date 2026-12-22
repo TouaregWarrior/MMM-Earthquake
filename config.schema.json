@@ -1,0 +1,211 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MMM-Earthquake",
+  "description": "Options inside the MagicMirror\u00b2 module config object.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "highlightNew": {
+      "type": "boolean",
+      "description": "Highlight newly detected events after the initial load.",
+      "default": true
+    },
+    "showStatistics": {
+      "type": "boolean",
+      "description": "Show the matching 24-hour count and strongest magnitude.",
+      "default": true
+    },
+    "showSignificantAlert": {
+      "type": "boolean",
+      "description": "Show the latest qualifying event above the list.",
+      "default": true
+    },
+    "showTsunamiInfo": {
+      "type": "boolean",
+      "description": "Show a tsunami information link for flagged events.",
+      "default": true
+    },
+    "showUpdateTime": {
+      "type": "boolean",
+      "description": "Display the last refresh time in the module header.",
+      "default": true
+    },
+    "showDepth": {
+      "type": "boolean",
+      "description": "Display depth in kilometres.",
+      "default": false
+    },
+    "useColour": {
+      "type": "boolean",
+      "description": "Colour magnitudes by threshold.",
+      "default": true
+    },
+    "maxEntries": {
+      "type": "integer",
+      "description": "Maximum number of earthquake rows.",
+      "default": 5,
+      "minimum": 1
+    },
+    "minMagnitude": {
+      "type": "number",
+      "description": "Only include events strictly above this magnitude.",
+      "default": 2
+    },
+    "significantMagnitude": {
+      "type": "number",
+      "description": "Minimum magnitude for the banner, inclusive.",
+      "default": 7
+    },
+    "highlightDuration": {
+      "type": "integer",
+      "description": "Highlight duration in milliseconds.",
+      "default": 300000,
+      "minimum": 0
+    },
+    "alertDuration": {
+      "type": "integer",
+      "description": "Banner duration in milliseconds from the event time.",
+      "default": 3600000,
+      "minimum": 0,
+      "maximum": 86400000
+    },
+    "updateInterval": {
+      "type": "integer",
+      "description": "Refresh interval in milliseconds.",
+      "default": 60000,
+      "minimum": 60000,
+      "maximum": 2147483647
+    },
+    "timeMode": {
+      "type": "string",
+      "description": "Show local time, event age or both.",
+      "default": "absolute",
+      "enum": [
+        "absolute",
+        "relative",
+        "both"
+      ]
+    },
+    "width": {
+      "type": "string",
+      "description": "CSS width such as 450px or 100%.",
+      "default": "450px",
+      "pattern": "\\S"
+    },
+    "latitude": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Search centre in decimal degrees.",
+      "default": null,
+      "minimum": -90,
+      "maximum": 90
+    },
+    "longitude": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "description": "Search centre in decimal degrees.",
+      "default": null,
+      "minimum": -180,
+      "maximum": 180
+    },
+    "radiusKm": {
+      "type": "number",
+      "description": "Radius in kilometres. Zero selects worldwide coverage.",
+      "default": 0,
+      "minimum": 0
+    },
+    "boldMagnitude": {
+      "description": "Bold at or above this magnitude. Set false to disable.",
+      "default": 7,
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "const": false
+        }
+      ]
+    },
+    "magnitudeColours": {
+      "type": "array",
+      "description": "Bands based on the displayed magnitude.",
+      "default": [
+        {
+          "min": 0,
+          "colour": "#B5E8B5"
+        },
+        {
+          "min": 3,
+          "colour": "#66DD88"
+        },
+        {
+          "min": 4,
+          "colour": "#CCDD55"
+        },
+        {
+          "min": 5,
+          "colour": "#FFDD44"
+        },
+        {
+          "min": 6,
+          "colour": "#FF9933"
+        },
+        {
+          "min": 7,
+          "colour": "#FF5533"
+        },
+        {
+          "min": 8,
+          "colour": "#FF0000"
+        }
+      ],
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "min",
+          "colour"
+        ],
+        "properties": {
+          "min": {
+            "type": "number",
+            "description": "Inclusive lower threshold."
+          },
+          "colour": {
+            "type": "string",
+            "pattern": "\\S",
+            "description": "CSS colour such as #FF0000."
+          }
+        }
+      }
+    }
+  },
+  "if": {
+    "required": [
+      "radiusKm"
+    ],
+    "properties": {
+      "radiusKm": {
+        "exclusiveMinimum": 0
+      }
+    }
+  },
+  "then": {
+    "required": [
+      "latitude",
+      "longitude"
+    ],
+    "properties": {
+      "latitude": {
+        "type": "number"
+      },
+      "longitude": {
+        "type": "number"
+      }
+    }
+  }
+}
